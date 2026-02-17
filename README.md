@@ -1,4 +1,4 @@
-# WarZone 1.0 - Beginner Python Contest
+# WarZone 1.0 - Beginner Python Contest (CODING LITERACY INITIATIVE (CLI))
 
 Welcome to WarZone 1.0, a 90-minute beginner-level Python contest. This set is designed for first-year university students who have completed Python basics (variables, input/output, conditionals, loops, lists, strings, basic functions). No OOP. No external libraries.
 

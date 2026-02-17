@@ -1,17 +1,28 @@
 # Problem 01: Badge Tap Logger
 #
 # Problem Statement:
-# A security system records badge taps as log lines. Each line has a time,
-# a user ID, and an action (IN or OUT). Given a target user ID, count how
-# many IN and OUT actions appear for that user.
+# A security system logs every badge tap. Each log entry contains:
+# - A timestamp in HH:MM format (e.g., 09:00)
+# - A user ID (a string with no spaces)
+# - An action: either "IN" or "OUT"
+#
+# You are given a target user ID and N log entries.
+# Your task: Count how many times the target user performed an "IN" action
+# and how many times they performed an "OUT" action.
+#
+# Ignore all log entries for other users.
 #
 # Input Format:
-# Line 1: target_user (string)
-# Line 2: N (number of log lines)
-# Next N lines: "HH:MM user_id action"
+# Line 1: target_user (a string, the user you're tracking)
+# Line 2: N (an integer, the number of log lines)
+# Next N lines: Each contains three space-separated values:
+#               "HH:MM user_id action"
+#               where HH:MM is time, user_id is a string, action is IN or OUT
 #
 # Output Format:
-# Two integers: in_count out_count
+# Print two integers separated by a space: in_count out_count
+# - in_count: number of IN actions by the target user
+# - out_count: number of OUT actions by the target user
 #
 # Constraints:
 # 1 <= N <= 10^4
@@ -31,6 +42,12 @@
 # 2 2
 #
 # Explanation:
-# The target user u10 appears twice with IN and twice with OUT.
+# Target user is u10.
+# Line 1: u10 IN -> count IN
+# Line 2: u11 IN -> ignore (different user)
+# Line 3: u10 OUT -> count OUT
+# Line 4: u10 IN -> count IN
+# Line 5: u10 OUT -> count OUT
+# Total: 2 IN, 2 OUT
 #
 # Write your solution below.
