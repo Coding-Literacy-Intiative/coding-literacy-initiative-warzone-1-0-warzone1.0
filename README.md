@@ -18,15 +18,19 @@ Welcome to WarZone 1.0, a 90-minute beginner-level Python contest. This set is d
 
 ## Problem Set
 
-1) Easy - Badge Tap Logger (string parsing)
-2) Easy - Cooling Fan Threshold
-3) Easy - Shift Pattern Banner (pattern/logic)
-4) Medium - Ticket Queue Cleanup (list processing)
-5) Medium - Alert Deduplicator (string manipulation)
-6) Medium - Inventory Delta (list processing)
-7) Medium - Email Masker (string manipulation)
-8) Hard - Packet Replay Simulator (simulation)
-9) Hard - Access Matrix Audit (multi-condition logic)
-10) Hard - Daily Usage Analyzer (mini data-analysis)
+1) Easy - Badge Tap Logger (string parsing) -- 1 mark
+2) Easy - Cooling Fan Threshold -- 1 mark
+3) Easy - Shift Pattern Banner (pattern/logic) -- 1 mark
+4) Medium - Ticket Queue Cleanup (list processing) -- 3 mark
+5) Medium - Alert Deduplicator (string manipulation) -- 3 mark
+6) Medium - Inventory Delta (list processing) -- 3 mark
+7) Medium - Email Masker (string manipulation) -- 3 mark
+8) Hard - Packet Replay Simulator (simulation) -- 5 mark
+9) Hard - Access Matrix Audit (multi-condition logic) -- 5 mark
+10) Hard - Daily Usage Analyzer (mini data-analysis) -- 5 mark
 
 Each problem file contains the full statement, formats, constraints, and sample with explanation. Implement your solution below the commented prompt in each file.
+
+Attempt as much as possible. #*THE MORE THE BETTER*. Good Luck!!
+
+-- Shaun (Core Team)
