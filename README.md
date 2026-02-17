@@ -31,6 +31,10 @@ Welcome to WarZone 1.0, a 90-minute beginner-level Python contest. This set is d
 
 Each problem file contains the full statement, formats, constraints, and sample with explanation. Implement your solution below the commented prompt in each file.
 
-Attempt as much as possible. #*THE MORE THE BETTER*. Good Luck!!
+Attempt as much as possible. 
+
+### THE MORE THE BETTER 
+
+Good Luck!!
 
 -- Shaun (Core Team)
